@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="일상의 미 — EVERYDAY ESSENTIALS，日常之美，從簡單開始。" />
+    <title>일상의 미 — EVERYDAY ESSENTIALS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳至主要內容</a>
+    <div class="announcement">日常之美，從簡單開始。　｜　互動示意：新品標籤、價格、尺寸與免運門檻並非實際販售資訊。</div>
+
+    <header class="site-header">
+      <button class="menu-toggle icon-button" type="button" aria-label="開啟手機選單" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <a class="wordmark" href="#home" aria-label="일상의 미 首頁">
+        <span>일상의 미</span><small>EVERYDAY ESSENTIALS</small>
+      </a>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="主要導覽">
+        <a href="#home">HOME</a>
+        <a href="#shop">SHOP</a>
+        <a href="#new-arrivals">NEW ARRIVALS</a>
+        <a href="#lookbook">LOOKBOOK</a>
+        <a href="#about">ABOUT</a>
+        <button class="mobile-search-link" type="button" data-open-search>搜尋商品</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="開啟搜尋" aria-expanded="false" aria-controls="search-panel">搜尋</button>
+        <a class="icon-button" href="#wishlist" aria-label="收藏清單">收藏 <span class="header-count" id="favorite-count">0</span></a>
+        <a class="icon-button header-cart" href="#cart" aria-label="購物車">購物車 <span class="header-count" id="cart-count">0</span></a>
+      </div>
+    </header>
+
+    <div class="search-panel" id="search-panel" hidden>
+      <form class="search-form" id="search-form" role="search">
+        <label class="sr-only" for="site-search">搜尋商品名稱、分類或顏色</label>
+        <input id="site-search" name="q" type="search" placeholder="搜尋商品、分類或顏色" autocomplete="off" />
+        <button class="button button-dark" type="submit">搜尋</button>
+        <button class="icon-button search-close" type="button" aria-label="關閉搜尋">關閉</button>
+      </form>
+    </div>
+
+    <main id="main">
+      <section class="page-section is-active" id="home" aria-labelledby="home-title">
+        <div class="hero">
+          <picture class="hero-picture is-active" id="hero-picture-primary">
+            <source id="hero-mobile-source" media="(max-width: 640px)" srcset="./形象資料夾/Gemini_Generated_Image_n9zrszn9zrszn9zr.jfif" />
+            <img id="hero-image" src="./形象資料夾/Gemini_Generated_Image_ycrjmjycrjmjycrj.jfif" alt="冬日午後，兩位朋友在草地與樹影間散步" fetchpriority="high" />
+          </picture>
+          <picture class="hero-picture" id="hero-picture-secondary" aria-hidden="true">
+            <source id="hero-mobile-source-secondary" media="(max-width: 640px)" srcset="./形象資料夾/Gemini_Generated_Image_tr8xn5tr8xn5tr8x.jfif" />
+            <img id="hero-image-secondary" src="./形象資料夾/Gemini_Generated_Image_mi2a2wmi2a2wmi2a.jfif" alt="" />
+          </picture>
+          <div class="hero-video-layer" id="hero-video-layer" aria-hidden="true">
+            <video
+              id="hero-video"
+              muted
+              loop
+              playsinline
+              preload="none"
+              poster="./形象資料夾/Gemini_Generated_Image_ycrjmjycrjmjycrj.jfif"
+            >
+              <source src="./形象資料夾/gemini_generated_video_6d5c4356.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="hero-shade"></div>
+          <div class="hero-copy">
+            <p class="eyebrow" id="hero-eyebrow">A QUIETER KIND OF EVERYDAY</p>
+            <h1 id="home-title">일상의 미,<br />단순함에서 시작되다</h1>
+            <p id="hero-description">為每一個平凡日子，挑選剛剛好的衣著。</p>
+            <a class="button button-light" id="hero-link" href="#shop">探索日常選品 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-controls" aria-label="Banner 輪播控制">
+            <button class="hero-arrow" type="button" data-hero-step="-1" aria-label="上一張 Banner">←</button>
+            <div class="hero-dots" id="hero-dots"></div>
+            <button class="hero-arrow" type="button" data-hero-step="1" aria-label="下一張 Banner">→</button>
+          </div>
+          <span class="hero-index" id="hero-index">01 — 03</span>
+        </div>
+        <div class="content-wrap home-intro">
+          <div><p class="eyebrow">LESS, BUT MEANINGFUL</p><h2>把喜歡的，<br class="mobile-break" />留在日常裡。</h2></div>
+          <p class="intro-copy">柔和的色調、自在的剪裁，讓衣服成為生活的一部分。從今天開始，慢慢穿出自己的節奏。</p>
+        </div>
+        <div class="content-wrap featured-block">
+          <div class="section-heading">
+            <div><p class="eyebrow">THE EVERYDAY EDIT</p><h2>日常選品</h2></div>
+            <a class="text-link" href="#shop">查看全部 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="product-grid product-grid-home" id="home-products"></div>
+        </div>
+      </section>
+
+      <section class="page-section content-wrap page-content" id="shop" aria-labelledby="shop-title" hidden>
+        <div class="page-heading">
+          <p class="eyebrow" id="shop-eyebrow">SHOP ALL</p>
+          <h1 id="shop-title">日常選品</h1>
+          <p>簡單耐穿，陪你度過每一個日常。</p>
+        </div>
+        <p class="demo-note">價格與尺寸為互動示意資料，尚未連接實際商品、庫存或付款。</p>
+        <div class="shop-toolbar">
+          <span id="result-count" aria-live="polite">商品</span>
+          <label class="sort-control">排序
+            <select id="sort-select" aria-label="商品排序">
+              <option value="featured">推薦排序</option>
+              <option value="newest">最新上架</option>
+              <option value="price-asc">價格由低至高</option>
+              <option value="price-desc">價格由高至低</option>
+            </select>
+          </label>
+          <button class="button button-outline filter-toggle" type="button" aria-expanded="false" aria-controls="filter-form">篩選 <span aria-hidden="true">＋</span></button>
+        </div>
+        <div class="filter-backdrop" id="filter-backdrop" hidden></div>
+          <form class="filter-panel" id="filter-form" hidden>
+          <div class="filter-heading"><strong>篩選商品</strong><button class="icon-button filter-close" type="button" aria-label="關閉篩選">關閉</button></div>
+          <label class="filter-field">分類
+            <select id="category-filter">
+              <option value="">全部分類</option><option value="上衣">上衣</option><option value="外套">外套</option><option value="下身">下身</option><option value="洋裝">洋裝</option>
+            </select>
+          </label>
+          <label class="filter-field">尺寸（示意）
+            <select id="size-filter"><option value="">所有尺寸</option><option value="S">S</option><option value="M">M</option><option value="L">L</option></select>
+          </label>
+          <fieldset class="color-filter"><legend>顏色</legend><div class="color-filter-options" id="color-filter-options"></div></fieldset>
+          <fieldset class="price-filter"><legend>示意價格範圍</legend><div class="price-inputs">
+            <label>最低 <input id="min-price" type="number" min="0" step="100" inputmode="numeric" placeholder="0" /></label>
+            <span aria-hidden="true">—</span>
+            <label>最高 <input id="max-price" type="number" min="0" step="100" inputmode="numeric" placeholder="不限" /></label>
+          </div></fieldset>
+          <div class="filter-actions"><button class="button button-outline" id="clear-filters" type="reset">清除條件</button><button class="button button-dark" type="submit">查看結果</button></div>
+        </form>
+        <div class="product-grid" id="shop-products"></div>
+        <p class="empty-message" id="shop-empty" hidden>找不到符合條件的商品，請調整搜尋或篩選條件。</p>
+      </section>
+
+      <section class="page-section content-wrap page-content" id="product" aria-labelledby="product-title" hidden>
+        <nav class="breadcrumbs" aria-label="麵包屑"><a href="#home">首頁</a><span>/</span><a href="#shop">所有商品</a><span>/</span><span id="product-breadcrumb">商品</span></nav>
+        <div id="product-detail"></div>
+        <section class="related-block" aria-labelledby="related-title"><div class="section-heading"><div><p class="eyebrow">YOU MAY ALSO LIKE</p><h2 id="related-title">搭配推薦</h2></div><a class="text-link" href="#shop">所有商品 →</a></div><div class="product-grid" id="related-products"></div></section>
+      </section>
+
+      <section class="page-section content-wrap page-content" id="wishlist" aria-labelledby="wishlist-title" hidden>
+        <div class="page-heading"><p class="eyebrow">YOUR SAVED PIECES</p><h1 id="wishlist-title">收藏清單</h1><p>將喜歡的日常單品留在這裡。</p></div>
+        <div class="product-grid" id="wishlist-products"></div>
+        <div class="empty-state" id="wishlist-empty" hidden><h2>還沒有收藏商品</h2><p>點選商品卡上的愛心，將喜歡的單品加入收藏。</p><a class="button button-dark" href="#shop">探索所有商品</a></div>
+      </section>
+
+      <section class="page-section content-wrap page-content" id="lookbook" aria-labelledby="lookbook-title" hidden>
+        <div class="page-heading"><p class="eyebrow">A MOMENT IN EVERYDAY</p><h1 id="lookbook-title">日常，慢慢穿。</h1><p>在熟悉的風景裡，找到自己的步調。</p></div>
+        <div class="lookbook-grid">
+          <article class="lookbook-tile lookbook-tile-tall"><a href="#product/p03"><img src="./形象資料夾/Gemini_Generated_Image_n9zrszn9zrszn9zr.jfif" alt="兩位朋友在階梯間休憩的冬日穿搭" loading="lazy" /></a><p>01　A softer afternoon</p><a class="text-link" href="#product/p03">探索相近風格單品 <span aria-hidden="true">↗</span></a></article>
+          <article class="lookbook-tile"><a href="#product/p20"><img src="./形象資料夾/Gemini_Generated_Image_mi2a2wmi2a2wmi2a.jfif" alt="城市水泥建築旁的日常穿搭" loading="lazy" /></a><p>02　Between moments</p><a class="text-link" href="#product/p20">探索相近風格單品 <span aria-hidden="true">↗</span></a></article>
+          <article class="lookbook-tile"><a href="#product/p02"><img src="./形象資料夾/Gemini_Generated_Image_skobajskobajskob.jfif" alt="午後草地上的冬日穿搭" loading="lazy" /></a><p>03　A walk in the sun</p><a class="text-link" href="#product/p02">探索相近風格單品 <span aria-hidden="true">↗</span></a></article>
+        </div>
+        <section class="related-block"><div class="section-heading"><div><p class="eyebrow">THE LOOKBOOK EDIT</p><h2>情境選品</h2></div><a class="text-link" href="#shop">查看全部 →</a></div><div class="product-grid" id="lookbook-products"></div></section>
+      </section>
+
+      <section class="page-section content-wrap page-content" id="cart" aria-labelledby="cart-title" hidden>
+        <div class="page-heading"><p class="eyebrow">YOUR EVERYDAY PICKS</p><h1 id="cart-title">購物車</h1><p class="demo-note">此購物車只儲存在本機瀏覽器；不會送出訂單或進行付款。</p></div>
+        <div class="cart-layout" id="cart-layout">
+          <div class="cart-list" id="cart-list"></div>
+          <aside class="cart-summary" id="cart-summary"></aside>
+        </div>
+        <div class="empty-state" id="cart-empty" hidden><p class="empty-mark">—</p><h2>購物車目前是空的</h2><p>慢慢挑選，找到適合你的日常單品。</p><a class="button button-dark" href="#shop">繼續購物</a></div>
+      </section>
+
+      <section class="page-section content-wrap page-content" id="about" aria-labelledby="about-title" hidden>
+        <div class="about-layout"><div class="about-copy"><p class="eyebrow">ABOUT 일상의 미</p><h1 id="about-title">日常之美，<br />從簡單開始。</h1><p>일상의 미，意為「日常的美」。我們相信，真正喜歡的衣服，不必複雜，也不需要特別的場合。</p><p>以舒服的材質、安靜的色彩與自在的剪裁，陪伴每一段平凡而真實的生活。</p><a class="button button-outline" href="#lookbook">探索 Lookbook</a></div><img class="about-image" src="./形象資料夾/Gemini_Generated_Image_mi2a2wmi2a2wmi2a.jfif" alt="日常穿搭與城市建築的光影" loading="lazy" /></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top"><a class="wordmark footer-wordmark" href="#home"><span>일상의 미</span><small>EVERYDAY ESSENTIALS</small></a><p>日常之美，從簡單開始。</p><nav aria-label="頁尾導覽"><a href="#home">HOME</a><a href="#shop">SHOP</a><a href="#new-arrivals">NEW ARRIVALS</a><a href="#lookbook">LOOKBOOK</a><a href="#about">ABOUT</a><a href="#wishlist">收藏</a><a href="#cart">購物車</a></nav></div>
+      <div class="footer-bottom"><span>© 2026 일상의 미</span><span>DEMO STORE · NOT A CHECKOUT</span></div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="回到頁面頂端" hidden>↑ <span>TOP</span></button>
+    <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+    <dialog class="image-dialog" id="image-dialog" aria-label="商品圖片放大檢視">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="關閉圖片">×</button>
+      <img id="dialog-image" alt="" />
+    </dialog>
+    <dialog class="cart-drawer" id="cart-drawer" aria-labelledby="cart-drawer-title">
+      <div class="cart-drawer-content">
+        <header class="cart-drawer-header">
+          <div>
+            <p class="eyebrow">YOUR EVERYDAY PICKS</p>
+            <h2 id="cart-drawer-title">購物車 <span id="cart-drawer-count" aria-live="polite"></span></h2>
+          </div>
+          <button class="dialog-close" id="cart-drawer-close" type="button" aria-label="關閉購物車">×</button>
+        </header>
+        <div class="cart-drawer-body">
+          <div class="cart-drawer-list" id="cart-drawer-list"></div>
+          <div class="empty-state cart-drawer-empty" id="cart-drawer-empty" hidden>
+            <p class="empty-mark">—</p>
+            <h3>購物車目前是空的</h3>
+            <p>慢慢挑選，找到適合你的日常單品。</p>
+          </div>
+        </div>
+        <footer class="cart-drawer-footer">
+          <div id="cart-drawer-summary"></div>
+          <div class="cart-drawer-actions">
+            <a class="button button-dark" id="cart-drawer-page-link" href="#cart">前往購物車</a>
+            <a class="text-link" href="#shop">繼續購物</a>
+          </div>
+          <p class="cart-disclaimer">僅為瀏覽器中的購物車示範。未成立訂單、未扣款。</p>
+        </footer>
+      </div>
+    </dialog>
+
+    <script src="./products.js" defer></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
